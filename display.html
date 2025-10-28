@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tactile Display</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json">
+
+</head>
+<body>
+  <header>
+    <h1><i>Tactile Display</i>
+      <img src="logo.png" id="hand-icon">
+    </h1>
+  </header>
+
+  <main>
+    <div class="mic-section">
+      <button id="voice-btn">
+        <img src="mic.jpg" alt="Microphone">
+      </button>
+      <p>Speak</p>
+
+      <p id="spoken-text" style="font-size: 18px; text-align: center; color: #333;"></p>
+
+      <div id="spinner" style="display: none; text-align: center; margin-top: 10px;">
+        <p>Generating image, please wait...</p>
+      </div>
+
+      <div id="speech-box">
+        <p id="speech-output">Speak I will Listen...</p>
+      </div>
+    </div>
+
+    <!-- Dot Matrix Output Only -->
+    <div class="image-box" id="image-container"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* Basic Reset & Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #838181;
+}
+
+/* Header Styling */
+header {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#hand-icon {
+  width: 36px;
+  height: auto;
+  margin-left: 8px;
+}
+
+/* Main Section Layout */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  gap: 60px;
+}
+
+/* Mic Button Container */
+.mic-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Mic Button Styling */
+#voice-btn {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.5s;
+}
+
+#voice-btn:hover {
+  background-color: #ffffff;
+}
+
+#voice-btn img {
+  width: 100px;
+}
+
+/* Speak Text */
+.mic-section p {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+/* Speech Text Box */
+#speech-box {
+  width: 250px;
+  height: 50px;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+  padding: 10px;
+  font-size: 18px;
+  margin-top: 15px;
+
+}
+
+/* Image Box */
+#image-container {
+  width: 450px;
+  height: 450px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  overflow: auto;
+  padding: 10px;
+}
+
+
+#generated-image {
+  max-width: 100%;
+  max-height: 100%;
+  display: none;
+}
+
+#spinner p {
+  font-style: italic;
+  color: #666;
+}
+
+
+
+
+
